@@ -1,4 +1,5 @@
-﻿using Instagram.Menus;
+﻿using Instagram;
+using Instagram.Menus;
 using Microsoft.EntityFrameworkCore;
 
 // Ensure database is migrated to latest on startup
